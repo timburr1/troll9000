@@ -99,7 +99,7 @@ function secretSanta(msg) {
     
   //console.log(santaMap);
   messagePlayers(santaMap);
-  msg.reply("ho ho ho! DMs sent to " + dudes.length + " santas.");
+  msg.reply("Ho ho ho! DMs sent to " + dudes.length + " santas.");
 }
 
 async function rollCommand(interaction) {

@@ -16,7 +16,7 @@ In the project root folder, create a .env file with your bot's token, it should 
 
 
 Open the project in VSCode. Click on the Terminal menu -> New Terminal, and enter the following commands:
-```
+```sh
 $ npm install  
 $ npm run start
 ```
